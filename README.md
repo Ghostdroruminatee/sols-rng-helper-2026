@@ -3,6 +3,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Bungee&weight=700&size=44&pause=500&color=FF4500&center=true&vCenter=true&width=1100&height=130&lines=SOLS+RNG+SCRIPT+2026;AUTO+ROLL+%7C+BIOME+MACRO+%7C+ESP;ROLL+THE+IMPOSSIBLE" alt="Sols RNG Script 2026" />
 
 <br/>
+<img width="1280" height="720" alt="108" src="https://github.com/user-attachments/assets/1e9612db-5bd1-474e-9e1c-3f125753e024" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-FF4500?style=for-the-badge&labelColor=1A1A1A" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-1A1A1A?style=for-the-badge&labelColor=FF4500" />
